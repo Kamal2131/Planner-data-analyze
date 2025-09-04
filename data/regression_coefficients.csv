@@ -1,0 +1,9 @@
+feature,coefficient
+cat__competition_LOW,-0.1162831744778868
+cat__competition_MEDIUM,0.2357359440985995
+cat__geo_CA,-0.2689559874699897
+cat__geo_GB,1.3119402104485
+cat__geo_IN,2.0489345707642617
+cat__geo_US,-0.01156665094168738
+remainder__log_volume,0.08382323632437856
+log_volume,2.4555673833300284
